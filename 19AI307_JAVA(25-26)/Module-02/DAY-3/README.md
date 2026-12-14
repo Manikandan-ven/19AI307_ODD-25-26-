@@ -1,3 +1,4 @@
+
 # Ex.No:2(C) ACCESS SPECIFIERS
 
 ## QUESTION:
@@ -59,12 +60,12 @@ class prog {
     }
 
    
-    public void increaseStorage(int value) {
-        if (value > 0) {
-            this.storageCapacity += value;
-        }
-    }
+```
 
-## RESULT
+## OUTPUT:
+
+<img width="770" height="370" alt="image" src="https://github.com/user-attachments/assets/9d4d966e-568c-4c74-9ec6-a764701ec706" />
+
+## RESULT:
 
 Thus the output is executed successfully.

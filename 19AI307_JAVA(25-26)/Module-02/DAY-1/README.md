@@ -53,4 +53,12 @@ class prog {
         System.out.println(obj.getArea());
         System.out.println(obj.getCircumference());
     }
+}
+```
+
+## OUTPUT:
+
+<img width="467" height="250" alt="image" src="https://github.com/user-attachments/assets/3f8bee95-10ab-4cad-8f38-31310eb4acb6" />
+
+## RESULT:
 Thus the output is executed successfully.
